@@ -8,7 +8,7 @@
 这是第三方项目的学习导航，不代表原创作品、背书或已完成学习。仅保存链接与学习索引，不复制第三方源码。  
 A curated learning index of third-party projects, not an authorship claim or endorsement. This repository contains links and learning notes only.
 
-快照 / Snapshot: **2026-12-10 · 42 learning projects · 8 native Stars Lists**. Private repositories are excluded.
+快照 / Snapshot: **2026-12-10 · 41 online resources + 1 unavailable entry · 8 native Stars Lists**. Private repositories are excluded.
 
 ## Native Stars Lists / 原生收藏专辑
 
@@ -83,7 +83,7 @@ Priorities reflect relevance and learning sequence, not software quality or comp
 | **[ai-guide](https://github.com/liyupi/ai-guide)** | P2 | AI 工具与编程教程 / AI tools and coding tutorials | 按需求选工具 / Select tools around a real task | [Original / 原始仓库](https://github.com/liyupi/ai-guide) |
 | **[aicodeguide](https://github.com/automata/aicodeguide)** | P2 | AI 编程路线 / AI coding roadmap | 理解人机结对开发 / Human–AI development practice | [Original / 原始仓库](https://github.com/automata/aicodeguide) |
 | **[archify](https://github.com/tt-a1i/archify)** | P2 | 系统架构与流程图 / Architecture and workflow diagrams | 解释合规自动化的数据流 / Explain compliance data flows | [Original / 原始仓库](https://github.com/tt-a1i/archify) |
-| **[vibe-coding-cn](https://github.com/zoeykim311-del/vibe-coding-cn)** | P2 | 中文 AI 结对开发教程 / Chinese AI coding workflow guide | 学习上下文、测试与 Git 闭环 / Context, tests and Git workflow | [Preserved Fork / 保留的 Fork](https://github.com/zoeykim311-del/vibe-coding-cn) · upstream unavailable / 上游不可访问 |
+| **vibe-coding-cn** | P2 | 中文 AI 结对开发教程 / Chinese AI coding workflow guide | 学习上下文、测试与 Git 闭环 / Context, tests and Git workflow | Unavailable / 上游不可访问；Fork 已在本地备份后删除，无在线入口 |
 | **[vibe-vibe](https://github.com/datawhalechina/vibe-vibe)** | P2 | 零基础到产品教程 / From beginner to product | 用注册工作痛点练手 / Practice on regulatory work needs | [Original / 原始仓库](https://github.com/datawhalechina/vibe-vibe) |
 
 <a id="category-2"></a>
@@ -158,8 +158,8 @@ No dedicated third-party regulatory project yet; the native list is kept empty f
 
 Purposes are based on each fork’s description and README; the illustration skill has no README, so its description and SKILL.md are used. Original links come from GitHub parent metadata. Learning values and priorities are editorial recommendations. Check the upstream documentation and license before use.
 
-`vibe-coding-cn` 的上游目前返回 404，当前入口使用我的 Fork，并必须保留。旧上游地址仍可在历史审计依据中追溯，当前导航不依赖失效地址。
-The upstream of `vibe-coding-cn` returns 404. My fork is the active entry and must be retained.
+`vibe-coding-cn` 的上游不可访问；个人 Fork 已按本人确认，在完整本地备份后删除。当前无可用在线入口，不再列出失效链接。
+The upstream of `vibe-coding-cn` is unavailable. My fork was deleted after a verified local backup and explicit approval. No working online entry remains.
 
 [查看逐分支检查记录 / View branch audit](FORK_AUDIT.md) · [回到学习起点 / Back to start](#start-here)
 
@@ -167,4 +167,6 @@ The upstream of `vibe-coding-cn` returns 404. My fork is the active entry and mu
 
 [MFDS Regulatory Intelligence](https://github.com/zoeykim311-del/mfds-regulatory-intelligence) — 韩国 IVD 注册研究与人工复核 / Korean IVD research and human review. Separate from third-party collections.
 
-[FORK_AUDIT.md](FORK_AUDIT.md) preserves the historical comparison snapshot. [CLEANUP_REVIEW.md](CLEANUP_REVIEW.md) records the later asset review; no repositories have been deleted.
+[FORK_AUDIT.md](FORK_AUDIT.md) preserves the historical comparison snapshot. [CLEANUP_REVIEW.md](CLEANUP_REVIEW.md) records the later asset review; the subsequent approved cleanup is recorded in [CLEANUP_RESULTS.md](CLEANUP_RESULTS.md).
+
+[最终清理记录 / Final cleanup results](CLEANUP_RESULTS.md) — 42 third-party forks deleted after explicit approval; 41 upstream Stars and all 8 Lists retained.
